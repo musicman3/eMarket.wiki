@@ -1,4 +1,4 @@
 Welcome to the eMarket wiki!
 
-[[toc]]
-[[toc2]]
+[[f>toc]]
+[[f>toc2]]
