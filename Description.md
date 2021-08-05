@@ -27,7 +27,6 @@
 - Providers (SMS and more)
 - Staff manager
 - Action log
-- Tabs modules engine
 - Reviews (module)
 - Dashboard
 - Updates check
@@ -62,9 +61,7 @@ Let's walk through the most interesting places:
 
 **Action log**. In order to understand what actions are performed by personnel, you need to keep a log of actions. That is why this log was created.
 
-**Tabs modules engine**. Now you can add your own tab modules to products without editing the template
-
-**Reviews** (module). And the first such module of tabs was the module of reviews. In this module, a rating from 1 to 5 stars is available, as well as a comment on the order. Reviews for a product can only be left by those who have already bought this product. You cannot write more than one review for a product. In addition, all reviews are moderated, and the moderator decides for himself whether it is possible to publish a review, or to reject it.
+**Reviews** (module). In this module, a rating from 1 to 5 stars is available, as well as a comment on the order. Reviews for a product can only be left by those who have already bought this product. You cannot write more than one review for a product. In addition, all reviews are moderated, and the moderator decides for himself whether it is possible to publish a review, or to reject it.
 
 **Dashboard**. These are various graphs and statistics. Always wondering how things are going.
 
