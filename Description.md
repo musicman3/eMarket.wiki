@@ -68,5 +68,3 @@ Let's walk through the most interesting places:
 **Updates check**. If a new version of the store is published, a notification will appear in the administrative part.
 
 **jsonRPC service**. This service was implemented in order to be able to connect third-party microservices. Adding a new jsonRPC function is easy. To do this, you need to add a new class to the appropriate section.
-
-By the time of the full release, we will add many of the necessary modules and features that will be useful in real work. At the moment, the online store is at the beta release stage. But already now you can look at what has been implemented, how it has been implemented and express your constructive proposals.
