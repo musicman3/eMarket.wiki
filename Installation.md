@@ -1,4 +1,4 @@
-Copy files to server and open page: http://localhost/controller/install
+Copy files to server and open page: `http://localhost/controller/install`
 
 Fill in the required information on the installation page and complete the installation. 
 
