@@ -20,7 +20,7 @@ In addition, prepared queries for PDO are used. This eliminates SQL injection at
 ***
 
 ### CSRF attack.  
-To protect against CSRF, **POST** data transmission via AJAX is used. All basic requests for data processing use AJAX over **POST**.  
+CSRF attack. To protect against CSRF, **POST** data transmission via AJAX is used. All requests for data processing use AJAX with **POST**.   
 
 ***
 
