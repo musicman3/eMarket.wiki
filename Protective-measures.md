@@ -3,7 +3,7 @@ To improve the security of the web application, we use the following types of pr
 ***
 
 ### Validation.  
-All incoming `POST/GET/SERVER` requests are validated using filter_input. At the same time, unsafe characters are simultaneously replaced with their html entities using `FILTER_SANITIZE_SPECIAL_CHARS`  
+All incoming `POST/GET/SERVER` requests are validated using `filter_input`. At the same time, unsafe characters are simultaneously replaced with their html entities using `FILTER_SANITIZE_SPECIAL_CHARS`  
 See: https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Valid.php
 
 ***
