@@ -24,6 +24,17 @@ We also use validation through data hashing at order completion. This allows you
 
 ***
 
+### Passwords.  
+We use irreversible hashing to store passwords in a database. Even having obtained the hash, an attacker will not be able to gain access to the password because we are using modern hashing methods using the `password_hash` function and the `PASSWORD_BCRYPT/PASSWORD_ARGON2I` algorithms.  
+See: https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Pdo.php
+
+***
+
+### $_SESSION instead of COOKIE.  
+We do not use `cookies` to store important user data, as in this case important data is stored on the client side. This can pose a security risk. Therefore, all important user data and shopping cart data is stored in sessions on the server side. This increases the security of the application. 
+
+***
+
 **Note**: _Application security is also affected by server settings. The server settings are not related to the application code, and therefore you need to consult with a server security specialist or investigate the issue yourself._
 
 `If you find any problem with the security of the application, then please contact us or send a report. This will allow you to take action in time and release the patch. Together we can make the app better. `
