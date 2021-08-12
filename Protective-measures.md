@@ -10,7 +10,7 @@ See: https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Valid.p
 
 ### Filtering the output.  
 All data that we receive from the database goes through a filtering process. This is necessary to protect against XSS, LFI and other types of attacks.  
-See: https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Pdo.php
+See: `Func::outputDataFiltering()` https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Pdo.php
 
 ***
 
