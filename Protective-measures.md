@@ -24,7 +24,7 @@ We also use validation through data hashing at order completion. This allows you
 
 ***
 
-### Passwords.  
+### Passwords and hashing.  
 We use irreversible hashing to store passwords in a database. Even having obtained the hash, an attacker will not be able to gain access to the password because we are using modern hashing methods using the `password_hash` function and the `PASSWORD_BCRYPT/PASSWORD_ARGON2I` algorithms.  
 See: https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Pdo.php
 
