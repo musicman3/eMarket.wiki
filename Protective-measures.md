@@ -3,12 +3,14 @@ To improve the security of the web application, we use the following types of pr
 ***
 
 ### Validation.  
-All incoming `POST/GET/SERVER` requests are validated using filter_input. At the same time, unsafe characters are simultaneously replaced with their html entities using `FILTER_SANITIZE_SPECIAL_CHARS` (see https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Valid.php)
+All incoming `POST/GET/SERVER` requests are validated using filter_input. At the same time, unsafe characters are simultaneously replaced with their html entities using `FILTER_SANITIZE_SPECIAL_CHARS`  
+See https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Valid.php
 
 ***
 
 ### Filtering the output.  
-All data that we receive from the database goes through a filtering process. This is necessary to protect against XSS, LFI and other types of attacks. (see: https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Pdo.php)
+All data that we receive from the database goes through a filtering process. This is necessary to protect against XSS, LFI and other types of attacks.  
+See: https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Pdo.php
 
 ***
 
