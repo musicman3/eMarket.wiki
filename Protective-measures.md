@@ -1,0 +1,27 @@
+To improve the security of the web application, we use the following types of protection:
+
+***
+
+### Validation.  
+All incoming `POST/GET/SERVER` requests are validated using filter_input. At the same time, unsafe characters are simultaneously replaced with their html entities using `FILTER_SANITIZE_SPECIAL_CHARS` (see https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Valid.php)
+
+***
+
+### Filtering the output.  
+All data that we receive from the database goes through a filtering process. This is necessary to protect against XSS, LFI and other types of attacks. (see: https://github.com/musicman3/eMarket/blob/master/model/eMarket/Core/Pdo.php)
+
+***
+
+### Prepared queries.  
+In addition, prepared queries for PDO are used. This eliminates SQL injection attacks.
+
+***
+
+### Substitution of order data.  
+We also use validation through data hashing at order completion. This allows you to close the attack when spoofing order data.
+
+***
+
+**Note**: Application security is also affected by server settings. The server settings are not related to the application code, and therefore you need to consult with a server security specialist or investigate the issue yourself.
+
+If you find any problem with the security of the application, then please contact us or send a report. This will allow you to take action in time and release the patch. Together we can make the app better. 
