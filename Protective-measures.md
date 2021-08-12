@@ -37,4 +37,4 @@ We do not use `cookies` to store important user data, as in this case important 
 
 **Note**: _Application security is also affected by server settings. The server settings are not related to the application code, and therefore you need to consult with a server security specialist or investigate the issue yourself._
 
-**If you find any problem with the security of the application, then please contact us or send a report. This will allow you to take action in time and release the patch. Together we can make the app better.**
+**If you find any security issues with the application, please contact us or submit a report. This will allow us to take action in time and release the patch. Together we can make the app better.**
