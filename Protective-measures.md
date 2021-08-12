@@ -19,6 +19,9 @@ In addition, prepared queries for PDO are used. This eliminates SQL injection at
 
 ***
 
+### CSRF attack.  
+To protect against CSRF, `POST` data transmission via AJAX is used. All major incoming requests use AJAX via `POST`. 
+
 ### Substitution of order data.  
 We also use validation by hashing the data and comparing it to the originals when completing an order. This allows you to close the order data spoofing attack.
 
