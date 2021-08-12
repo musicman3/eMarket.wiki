@@ -20,7 +20,7 @@ In addition, prepared queries for PDO are used. This eliminates SQL injection at
 ***
 
 ### Substitution of order data.  
-We also use validation through data hashing at order completion. This allows you to close the attack when spoofing order data.
+We also use validation by hashing the data and comparing it to the originals when completing an order. This allows you to close the order data spoofing attack.
 
 ***
 
