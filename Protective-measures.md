@@ -25,7 +25,7 @@ To protect against CSRF attacks, we use a system with validation through CSRF to
 ***
 
 ### Substitution of order data.  
-We also use validation by hashing the data and comparing it to the originals when completing an order. This allows you to close the order data spoofing attack.
+To protect against CSRF attacks, we use a system with validation through CSRF tokens. To add, change or delete any data, only POST requests with SCRF tokens or POST JSON are used. GET requests are used only for navigation and receiving data through routing.
 
 ***
 
