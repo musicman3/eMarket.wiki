@@ -20,7 +20,7 @@ In addition, prepared queries for PDO are used. This eliminates SQL injection at
 ***
 
 ### CSRF protection.  
-To protect against CSRF attacks, we use a system with validation through CSRF tokens. To add, change or delete any data, only POST requests with SCRF tokens or POST JSON are used. GET requests are used only for navigation and receiving data through routing.
+To protect against CSRF attacks, we use a system with validation through CSRF tokens. To add, change or delete any data, only POST requests with SCRF tokens or JSON POST are used. GET requests are used only for navigation and receiving data through routing.
 ***
 
 ### Substitution of order data.  
